@@ -20053,8 +20053,8 @@
 }
 },
 "WLF00005876": {
-"_stamp": "20250805",
-"_fetched": 1790072166,
+"_stamp": "20261201",
+"_fetched": 1796603167,
 "detail": {
 "resultCode": "0",
 "resultMessage": "SUCCESS",
@@ -20076,8 +20076,8 @@
 "slctCritCn": "장애인복지법 제32조에 의한 등록장애인임신, 출산 또는 영유아 자녀를 둔 여성장애인중증 및 고령의 독거 여성장애인",
 "alwServCn": "서비스(가사 출산, 양육 등 지원)",
 "aplyMtdCn": "내방 및 전화문의",
-"inqNum": "2901",
-"lastModYmd": "20250805"
+"inqNum": "3642",
+"lastModYmd": "20261201"
 }
 },
 "WLF00000581": {
@@ -20586,8 +20586,8 @@
 }
 },
 "WLF00001193": {
-"_stamp": "20250610",
-"_fetched": 1790072166,
+"_stamp": "20261201",
+"_fetched": 1796603168,
 "detail": {
 "resultCode": "0",
 "resultMessage": "SUCCESS",
@@ -20603,12 +20603,12 @@
 "sprtCycNm": "월",
 "srvPvsnNm": "기타",
 "aplyMtdNm": "방문",
-"sprtTrgtCn": "의정부시에 거주하는 등록장애인 중 보장구 이용자 중 보장구 내구연한이 남아 있는 자",
+"sprtTrgtCn": "의정부시에 거주하는 등록장애인 중 보장구 이용자",
 "slctCritCn": "기초생활보장수급자, 차상위계층, 일반 등록 장애인",
 "alwServCn": "기초생활수급자 및 차상위 장애인 - 연간 20만원일반장애인- 연간 10만원(건당, 50%한도 지원)",
 "aplyMtdCn": "거주지 동 주민센터에 보장구 수리 서비스 신청서 및 의뢰서를 작성하면, 동주민센터 담당자는 장애인보장구 수리 신청서는 시 담당자에게 장애인보장구 의뢰서는 수리 지정업체에  각각 보냄. 의뢰서를 받은 지정업체는 장애인 가구를 방문하여 수리를 실시하고 비용은 시청에 청구함",
-"inqNum": "1971",
-"lastModYmd": "20250610"
+"inqNum": "2555",
+"lastModYmd": "20261201"
 }
 },
 "WLF00002032": {
@@ -20767,8 +20767,8 @@
 }
 },
 "WLF00002333": {
-"_stamp": "20240702",
-"_fetched": 1790072166,
+"_stamp": "20261204",
+"_fetched": 1796603166,
 "detail": {
 "resultCode": "0",
 "resultMessage": "SUCCESS",
@@ -20790,8 +20790,8 @@
 "slctCritCn": "만50세 이상: 기초생활 수급자, 차상위 계층, 장애인, 국가유공자, 결혼이민자 \r만60세 군민",
 "alwServCn": "본인부담금 감면",
 "aplyMtdCn": "신분증 및 자격확인서 지참하여 방문",
-"inqNum": "1627",
-"lastModYmd": "20240702"
+"inqNum": "2157",
+"lastModYmd": "20261204"
 }
 },
 "WLF00001047": {
@@ -21090,7 +21090,7 @@
 },
 "WLF00001167": {
 "_stamp": "20210903",
-"_fetched": 1793570611,
+"_fetched": 1796603135,
 "detail": {
 "servId": "WLF00001167",
 "servNm": "장애인기업종합지원센터운영",
@@ -21111,7 +21111,7 @@
 },
 "WLF00003174": {
 "_stamp": "20210903",
-"_fetched": 1793570612,
+"_fetched": 1796603136,
 "detail": {
 "servId": "WLF00003174",
 "servNm": "장애인창업육성",
@@ -21132,7 +21132,7 @@
 },
 "WLF00003183": {
 "_stamp": "20210903",
-"_fetched": 1793570613,
+"_fetched": 1796603147,
 "detail": {
 "servId": "WLF00003183",
 "servNm": "장애인 표준사업장 설립지원",
@@ -21153,7 +21153,7 @@
 },
 "WLF00003170": {
 "_stamp": "20210903",
-"_fetched": 1793570614,
+"_fetched": 1796603149,
 "detail": {
 "servId": "WLF00003170",
 "servNm": "장애인 창업점포 지원사업",
@@ -21174,7 +21174,7 @@
 },
 "WLF00001147": {
 "_stamp": "20210903",
-"_fetched": 1793570615,
+"_fetched": 1796603150,
 "detail": {
 "servId": "WLF00001147",
 "servNm": "그 밖의 연장형 보육료 등 지원",
@@ -21196,7 +21196,7 @@
 },
 "WLF00005447": {
 "_stamp": "20240521",
-"_fetched": 1793570616,
+"_fetched": 1796603151,
 "detail": {
 "servId": "WLF00005447",
 "servNm": "산재근로자 보험급여",
@@ -21217,7 +21217,7 @@
 },
 "WLF00003210": {
 "_stamp": "20210903",
-"_fetched": 1793570617,
+"_fetched": 1796603152,
 "detail": {
 "servId": "WLF00003210",
 "servNm": "장애인기업 성장기반구축",
@@ -21238,7 +21238,7 @@
 },
 "WLF00000090": {
 "_stamp": "20210903",
-"_fetched": 1793570619,
+"_fetched": 1796603154,
 "detail": {
 "servId": "WLF00000090",
 "servNm": "대학의 장애학생지원센터 운영 지원",
@@ -21260,7 +21260,7 @@
 },
 "WLF00001021": {
 "_stamp": "20210903",
-"_fetched": 1793570620,
+"_fetched": 1796603155,
 "detail": {
 "servId": "WLF00001021",
 "servNm": "장애아동입양 양육보조금",
@@ -21273,7 +21273,7 @@
 "wlfareInfoOutlCn": "장애 아동을 입양한 가정에 양육보조금을 지원하여 장애아동의 국내입양 활성화 및 건전육성을 도모합니다.",
 "sprtCycNm": "월",
 "srvPvsnNm": "현금지급",
-"lifeArray": "청년, 청소년, 아동, 영유아",
+"lifeArray": "청년, 청소년, 영유아, 아동",
 "trgterIndvdlArray": "장애인",
 "intrsThemaArray": "생활지원, 입양·위탁",
 "resultCode": "0",
@@ -21282,7 +21282,7 @@
 },
 "WLF00001121": {
 "_stamp": "20210903",
-"_fetched": 1793570742,
+"_fetched": 1796603156,
 "detail": {
 "servId": "WLF00001121",
 "servNm": "장애입양아동 의료비지원",
@@ -21295,16 +21295,16 @@
 "wlfareInfoOutlCn": "장애아동을 입양한 국내입양가정에 의료비를 지원하여 장애아동의 국내입양 활성화 및 건전육성을 도모합니다.",
 "sprtCycNm": "수시",
 "srvPvsnNm": "현금지급",
-"lifeArray": "아동, 영유아, 청소년",
+"lifeArray": "영유아, 아동, 청소년",
 "trgterIndvdlArray": "장애인",
-"intrsThemaArray": "입양·위탁, 서민금융, 신체건강, 정신건강",
+"intrsThemaArray": "서민금융, 입양·위탁, 신체건강, 정신건강",
 "resultCode": "0",
 "resultMessage": "SUCCESS"
 }
 },
 "WLF00003261": {
 "_stamp": "20210903",
-"_fetched": 1793570743,
+"_fetched": 1796603158,
 "detail": {
 "servId": "WLF00003261",
 "servNm": "고엽제특별지원",
@@ -21325,7 +21325,7 @@
 },
 "WLF00000055": {
 "_stamp": "20210903",
-"_fetched": 1793570744,
+"_fetched": 1796603159,
 "detail": {
 "servId": "WLF00000055",
 "servNm": "통합문화이용권",
@@ -21347,7 +21347,7 @@
 },
 "WLF00003251": {
 "_stamp": "20210903",
-"_fetched": 1793570746,
+"_fetched": 1796603160,
 "detail": {
 "servId": "WLF00003251",
 "servNm": "산림보호지원단",
@@ -21360,7 +21360,7 @@
 "wlfareInfoOutlCn": "산림보호 분야의 안정적인 일자리 창출로 취업 취약계층을 지원하고, 불법산림훼손 계도, 감시 및 산림정화활동을 통해 건전한 산림생태계를 유지합니다.",
 "sprtCycNm": "월",
 "srvPvsnNm": "현금지급",
-"lifeArray": "중장년, 노년, 청년",
+"lifeArray": "노년, 중장년, 청년",
 "trgterIndvdlArray": "저소득, 장애인",
 "intrsThemaArray": "일자리",
 "resultCode": "0",
@@ -21369,7 +21369,7 @@
 },
 "WLF00001107": {
 "_stamp": "20210903",
-"_fetched": 1793570747,
+"_fetched": 1796603161,
 "detail": {
 "servId": "WLF00001107",
 "servNm": "지역아동센터 지원",
@@ -21383,7 +21383,7 @@
 "sprtCycNm": "수시",
 "srvPvsnNm": "프로그램/서비스(서비스)",
 "lifeArray": "청소년, 아동",
-"trgterIndvdlArray": "한부모·조손, 장애인, 다문화·탈북민, 저소득",
+"trgterIndvdlArray": "한부모·조손, 다문화·탈북민, 장애인, 저소득",
 "intrsThemaArray": "보호·돌봄, 생활지원, 문화·여가, 교육",
 "resultCode": "0",
 "resultMessage": "SUCCESS"
@@ -21391,7 +21391,7 @@
 },
 "WLF00003222": {
 "_stamp": "20210903",
-"_fetched": 1793570749,
+"_fetched": 1796603163,
 "detail": {
 "servId": "WLF00003222",
 "servNm": "버팀목전세자금대출",
@@ -21404,7 +21404,7 @@
 "wlfareInfoOutlCn": "무주택세대주의 주택전세자금 융자를 통해 주거안정을 지원합니다.",
 "sprtCycNm": "1회성",
 "srvPvsnNm": "현금대여(융자)",
-"lifeArray": "청년, 중장년, 노년",
+"lifeArray": "청년, 노년, 중장년",
 "trgterIndvdlArray": "장애인, 저소득, 다자녀, 다문화·탈북민, 한부모·조손",
 "intrsThemaArray": "서민금융, 주거",
 "resultCode": "0",
@@ -21413,7 +21413,7 @@
 },
 "WLF00005024": {
 "_stamp": "20230303",
-"_fetched": 1793570750,
+"_fetched": 1796603164,
 "detail": {
 "servId": "WLF00005024",
 "servNm": "장애인 자립지원 시범사업",
@@ -21428,7 +21428,7 @@
 "srvPvsnNm": "기타, 프로그램/서비스(서비스)",
 "lifeArray": "청년, 중장년",
 "trgterIndvdlArray": "장애인",
-"intrsThemaArray": "일자리, 주거, 생활지원, 신체건강",
+"intrsThemaArray": "일자리, 주거, 신체건강, 생활지원",
 "resultCode": "0",
 "resultMessage": "SUCCESS"
 }
@@ -21769,6 +21769,84 @@
 "aplyMtdCn": "희망이음 종사자 수당 신청",
 "inqNum": "65",
 "lastModYmd": "20261120"
+}
+},
+"WLF00006822": {
+"_stamp": "20261205",
+"_fetched": 1796603164,
+"detail": {
+"resultCode": "0",
+"resultMessage": "SUCCESS",
+"servId": "WLF00006822",
+"servNm": "중증장애인 자산형성 지원사업",
+"enfcBgngYmd": "20220101",
+"enfcEndYmd": "99991231",
+"bizChrDeptNm": "충청남도 보건복지국 장애인복지과",
+"ctpvNm": "충청남도",
+"servDgst": "중증장애인 경제적 자립 위한 자산형성",
+"trgterIndvdlNmArray": "장애인",
+"sprtCycNm": "월",
+"srvPvsnNm": "기타",
+"aplyMtdNm": "방문",
+"sprtTrgtCn": "기준 중위소득 100% 미만 중증장애인",
+"slctCritCn": "기준 중위소득 100% 미만 중증장애인",
+"alwServCn": "月 10~20만원 저축시 15만원 추가지급",
+"aplyMtdCn": "공고에 따라 읍면동사무소 접수신청",
+"inqNum": "241",
+"lastModYmd": "20261205"
+}
+},
+"WLF00006820": {
+"_stamp": "20261204",
+"_fetched": 1796603165,
+"detail": {
+"resultCode": "0",
+"resultMessage": "SUCCESS",
+"servId": "WLF00006820",
+"servNm": "재활용품 수집 취약계층 지원",
+"enfcBgngYmd": "20260101",
+"enfcEndYmd": "20261231",
+"bizChrDeptNm": "울산광역시 중구 복지교육국 노인장애인과",
+"ctpvNm": "울산광역시",
+"sggNm": "중구",
+"servDgst": "폐지 및 재활용품 등을 수집하는 취약계층의 안전 확보",
+"lifeNmArray": "중장년, 노년",
+"trgterIndvdlNmArray": "장애인, 저소득",
+"sprtCycNm": "1회성",
+"srvPvsnNm": "현물지급",
+"sprtTrgtCn": "관내 폐지 및 재활용품 수집하는 65세 노인과 등록장애인",
+"slctCritCn": "기준중위소득 이하 재활용품수집 노인 및 장애인",
+"alwServCn": "안전장비 및 물품 지원",
+"aplyMtdCn": "직접 지원(별도 신청사항 없음)",
+"inqNum": "81",
+"lastModYmd": "20261204"
+}
+},
+"WLF00006200": {
+"_stamp": "20260120",
+"_fetched": 1796603169,
+"detail": {
+"resultCode": "0",
+"resultMessage": "SUCCESS",
+"servId": "WLF00006200",
+"servNm": "장애인 더 건강소득 지원 시범사업",
+"enfcBgngYmd": "20261201",
+"enfcEndYmd": "99991231",
+"bizChrDeptNm": "충청북도 보건복지국 장애인복지과",
+"ctpvNm": "충청북도",
+"servDgst": "- 건강 증진 활동을 통해 장애인이 활발하게 사회활동에 참여할 동기를 부여\n- 정기적․주도적 신체활동으로 질환 예방 및 건강 증진에 기여",
+"lifeNmArray": "청년, 중장년, 노년",
+"trgterIndvdlNmArray": "장애인, 저소득",
+"intrsThemaNmArray": "서민금융",
+"sprtCycNm": "월",
+"srvPvsnNm": "현금지급, 현물지급",
+"aplyMtdNm": "방문",
+"sprtTrgtCn": "아래 조건을 모두 충족하는 자   -「장애인연금법」에 의한 장애인연금 수급자(시설수급자 제외)   - 스마트폰과 스마트워치 활용이 가능한 자       ※ 가족, 장애인활동지원사 등 타인의 도움으로 활용 가능한 자 포함",
+"slctCritCn": "장애인연금 수급자 중 소득인정액이 낮은 자 우선 선정 (국민기초생활수급자 > 차상위계층 > 차상위초과) (차상위 초과는 장애인연금 수급자 조사결과 소득인정액이 낮은자 우선 선정)",
+"alwServCn": "운동목표 달성시 현금 월 50천원 지급(단, 첫달은 스마트워치로 지급)",
+"aplyMtdCn": "주민등록상 주소지 읍․면․동 행정복지센터 방문신청",
+"inqNum": "179",
+"lastModYmd": "20260120"
 }
 }
 }
