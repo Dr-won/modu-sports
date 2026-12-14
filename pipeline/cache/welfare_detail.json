@@ -20001,13 +20001,13 @@
 }
 },
 "WLF00005700": {
-"_stamp": "20250806",
-"_fetched": 1790072166,
+"_stamp": "20261208",
+"_fetched": 1797236158,
 "detail": {
 "resultCode": "0",
 "resultMessage": "SUCCESS",
 "servId": "WLF00005700",
-"servNm": "공공산후조리원 이용료 지원 사업",
+"servNm": "공공산후조리원 운영",
 "enfcBgngYmd": "20240524",
 "enfcEndYmd": "99991231",
 "bizChrDeptNm": "강원특별자치도 양양군 육아지원센터",
@@ -20017,19 +20017,19 @@
 "lifeNmArray": "영유아, 청년, 중장년",
 "trgterIndvdlNmArray": "보훈대상자, 장애인, 저소득, 한부모·조손",
 "intrsThemaNmArray": "신체건강, 서민금융",
-"sprtCycNm": "분기",
+"sprtCycNm": "수시",
 "srvPvsnNm": "감면",
 "sprtTrgtCn": "·출산일 현재 양양군 1년 이상 주민등록을 두고 있는 산모 또는 그 배우자·「모자보건법 시행령」제17조의6 별표2의2 제2호제다목2)에 따른 지원대상자",
 "slctCritCn": "자격기준",
 "alwServCn": "자격기준에 해당될 시 공공산후조리원 입소 이용료 감면",
 "aplyMtdCn": "직접 지원(별도 신청사항 없음)",
-"inqNum": "2722",
-"lastModYmd": "20250806"
+"inqNum": "3566",
+"lastModYmd": "20261208"
 }
 },
 "WLF00002818": {
-"_stamp": "20250806",
-"_fetched": 1790072166,
+"_stamp": "20261211",
+"_fetched": 1797236157,
 "detail": {
 "resultCode": "0",
 "resultMessage": "SUCCESS",
@@ -20048,8 +20048,8 @@
 "slctCritCn": "청각장애인 정보접근보장 등을 위하여 수어통역용 영상전화기 운영",
 "alwServCn": "장애인이 생활함에 있어 안전하고 편리하게 시설 및 설비를 이용하고 정보에 접근하도록 보장- 수화통역용 영상전화기 비치",
 "aplyMtdCn": "금천구청 민원여권과, 동주민센터 방문시 수어통역영상전화기 사용 신청",
-"inqNum": "2183",
-"lastModYmd": "20250806"
+"inqNum": "2820",
+"lastModYmd": "20261211"
 }
 },
 "WLF00005876": {
@@ -20161,8 +20161,8 @@
 }
 },
 "WLF00003431": {
-"_stamp": "20250725",
-"_fetched": 1790072166,
+"_stamp": "20261210",
+"_fetched": 1797236155,
 "detail": {
 "resultCode": "0",
 "resultMessage": "SUCCESS",
@@ -20182,8 +20182,8 @@
 "slctCritCn": "위기에 처한 가구에게 공적 및 민간 맞춤보건복지서비스를 제공하여  위기해소에  기여하고자 함",
 "alwServCn": "○ 사회복지통합서비스의 종합 상담, 안내, 공적부조 및  민간자원 등 후원연계, 맞춤형 물품지원 등 대상자별 ons-stop 맞춤형 서비스 연계",
 "aplyMtdCn": "",
-"inqNum": "8300",
-"lastModYmd": "20250725"
+"inqNum": "9323",
+"lastModYmd": "20261210"
 }
 },
 "WLF00006121": {
@@ -20639,8 +20639,8 @@
 }
 },
 "WLF00004070": {
-"_stamp": "20250606",
-"_fetched": 1790072166,
+"_stamp": "20261208",
+"_fetched": 1797236156,
 "detail": {
 "resultCode": "0",
 "resultMessage": "SUCCESS",
@@ -20659,8 +20659,8 @@
 "slctCritCn": "생계 또는 의료급여 수급자 중 중증(1~2급 및 3급 중복 장애) 등록 장애인",
 "alwServCn": "1인당 매월 6만원 지급",
 "aplyMtdCn": "",
-"inqNum": "4063",
-"lastModYmd": "20250606"
+"inqNum": "4970",
+"lastModYmd": "20261208"
 }
 },
 "WLF00003424": {
